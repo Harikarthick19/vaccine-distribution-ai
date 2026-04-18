@@ -1,0 +1,9 @@
+hub_id,hub_name,district,latitude,longitude,capacity_doses,current_stock,temperature_celsius,last_restocked_date
+HUB_01,Chennai Central Hub,Chennai,13.0827,80.2707,50000,26677,5.5,2026-04-07
+HUB_02,Coimbatore Regional Hub,Coimbatore,11.0168,76.9558,35000,30954,3.6,2026-03-14
+HUB_03,Madurai South Hub,Madurai,9.9252,78.1198,30000,19422,4.7,2026-03-08
+HUB_04,Trichy Central Hub,Tiruchirappalli,10.7905,78.7047,28000,11738,5.1,2026-04-05
+HUB_05,Salem North Hub,Salem,11.6643,78.146,25000,13370,3.6,2026-04-08
+HUB_06,Vellore East Hub,Vellore,12.9165,79.1325,22000,9583,3.5,2026-03-21
+HUB_07,Tirunelveli South Hub,Tirunelveli,8.7139,77.7567,20000,17453,5.5,2026-03-22
+HUB_08,Thanjavur Delta Hub,Thanjavur,10.787,79.1378,18000,13366,6.9,2026-03-04
