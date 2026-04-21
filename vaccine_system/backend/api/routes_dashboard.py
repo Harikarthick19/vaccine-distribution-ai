@@ -4,7 +4,8 @@ Dashboard API routes for KPI metrics, map data, and chart data.
 
 import datetime
 from pathlib import Path
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Depends
+from security.auth import get_current_user
 
 router = APIRouter()
 DATA_DIR = Path(__file__).parent.parent / "data"
@@ -33,7 +34,7 @@ DISTRICT_COORDS = {
 
 
 @router.get("/kpis", summary="Get system-wide KPI metrics")
-async def get_kpis():
+async def get_kpis(current_user: dict = Depends(get_current_user)):
     """
     Return key performance indicators for the dashboard.
 
@@ -52,27 +53,46 @@ async def get_kpis():
         coverage = pd.read_csv(DATA_DIR / "immunization_coverage.csv")
         supply = pd.read_csv(DATA_DIR / "vaccine_supply.csv")
 
+        # ABAC: Filter by district if role is doctor
+        is_doctor = current_user["role"] == "doctor"
+        target_dist = current_user.get("assigned_district") if is_doctor else None
+
         latest_year = coverage["year"].max()
         latest_coverage = coverage[coverage["year"] == latest_year]
-        avg_coverage = round(latest_coverage["coverage_pct"].mean(), 1)
-        districts_covered = int((latest_coverage.groupby("district")["coverage_pct"].mean() >= 70).sum())
+        
+        if target_dist:
+            latest_coverage = latest_coverage[latest_coverage["district"] == target_dist]
+            supply = supply[supply["district"] == target_dist]
 
-        near_expiry_doses = int(supply[supply["near_expiry"]]["doses_available"].sum())
+        avg_coverage = round(latest_coverage["coverage_pct"].mean(), 1) if not latest_coverage.empty else 0
+        
+        # Safe aggregation for districts covered
+        if not latest_coverage.empty:
+            covered_mask = latest_coverage.groupby("district")["coverage_pct"].mean() >= 70
+            districts_covered = int(covered_mask.sum())
+        else:
+            districts_covered = 0
+
+        near_expiry_doses = int(supply[supply["near_expiry"]]["doses_available"].sum()) if not supply.empty else 0
 
         # RL cost savings estimate: RL reduces wastage by ~18% vs baseline
-        total_supply_value = (supply["doses_available"] * supply["cost_per_dose"]).sum()
-        cost_saved = int(total_supply_value * 0.18)
+        if not supply.empty:
+            total_supply_value = (supply["doses_available"] * supply["cost_per_dose"]).sum()
+            cost_saved = int(total_supply_value * 0.18)
+        else:
+            cost_saved = 0
 
         return {
             "status": "success",
             "kpis": {
                 "districts_covered": districts_covered,
-                "total_districts": 38,
+                "total_districts": 1 if target_dist else 38,
                 "coverage_pct": avg_coverage,
                 "doses_at_risk": near_expiry_doses,
                 "rl_cost_savings_inr": cost_saved,
-                "wastage_pct": round(100 - avg_coverage * 0.95, 1),
-                "last_updated": datetime.datetime.utcnow().isoformat() + "Z"
+                "wastage_pct": round(100 - avg_coverage * 0.95, 1) if avg_coverage > 0 else 0,
+                "last_updated": datetime.datetime.utcnow().isoformat() + "Z",
+                "scope": target_dist if target_dist else "GLOBAL"
             }
         }
     except Exception as e:
@@ -80,7 +100,7 @@ async def get_kpis():
 
 
 @router.get("/district-map", summary="Get per-district demand and coverage data for map visualization")
-async def get_district_map():
+async def get_district_map(current_user: dict = Depends(get_current_user)):
     """
     Return geographic data for each Tamil Nadu district for the demand heatmap.
 
@@ -104,8 +124,15 @@ async def get_district_map():
         risk_zones = get_risk_zones()
         risk_map = {r["district"]: r for r in risk_zones}
 
+        # ABAC: Filter by district if role is doctor
+        is_doctor = current_user["role"] == "doctor"
+        target_dist = current_user.get("assigned_district") if is_doctor else None
+
         result = []
         for district, (lat, lon) in DISTRICT_COORDS.items():
+            if target_dist and district != target_dist:
+                continue
+                
             cov_row = coverage_latest[coverage_latest["district"] == district]
             cov_pct = float(cov_row["coverage_pct"].values[0]) if not cov_row.empty else 75.0
             risk = risk_map.get(district, {})
@@ -126,7 +153,7 @@ async def get_district_map():
 
 
 @router.get("/forecast-chart", summary="Return time series data for line chart")
-async def get_forecast_chart():
+async def get_forecast_chart(current_user: dict = Depends(get_current_user)):
     """
     Return forecast time series data for the dashboard line chart.
 
@@ -149,8 +176,14 @@ async def get_forecast_chart():
             y = today.year + (today.month + i - 1) // 12
             labels.append(f"{datetime.date(y, m, 1).strftime('%b %Y')}")
 
-        # Sort and select top 5
-        sorted_districts = sorted(forecast.items(), key=lambda x: sum(x[1]), reverse=True)[:5]
+        # Sort and select top 5 (or filter by district for doctors)
+        target_dist = current_user.get("assigned_district") if current_user["role"] == "doctor" else None
+        
+        if target_dist:
+            sorted_districts = [(target_dist, forecast.get(target_dist, [0]*months_ahead))]
+        else:
+            sorted_districts = sorted(forecast.items(), key=lambda x: sum(x[1]), reverse=True)[:5]
+
         datasets = []
         colors = ["#3b82f6", "#10b981", "#f59e0b", "#ef4444", "#8b5cf6"]
         for i, (district, values) in enumerate(sorted_districts):
@@ -173,7 +206,7 @@ async def get_forecast_chart():
 
 
 @router.get("/inventory-chart", summary="Return per-hub inventory bar chart data")
-async def get_inventory_chart():
+async def get_inventory_chart(current_user: dict = Depends(get_current_user)):
     """
     Return hub inventory data formatted for bar chart visualization.
 

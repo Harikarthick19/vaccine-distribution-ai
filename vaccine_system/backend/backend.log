@@ -1,0 +1,112 @@
+INFO:     Will watch for changes in these directories: ['/Users/harikarthick/VaxD/vaccine_system/backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [11169] using WatchFiles
+INFO:     Started server process [11303]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[VaxAI] Starting AI Vaccine Distribution System...
+[VaxAI] DEMO_MODE=True -- instant pre-baked API responses active
+[VaxAI] Ready! Docs: http://localhost:8000/docs
+INFO:     127.0.0.1:52704 - "HEAD /docs HTTP/1.1" 200 OK
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/Users/harikarthick/VaxD/vaccine_system/backend/venv/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+INFO:     127.0.0.1:53840 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53840 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53840 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53840 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 53844) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53840 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53847 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53840 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53849 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53847 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53851 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53840 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53849 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53853 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:53847 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53851 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53854 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53840 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 53856) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:53849 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53847 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53851 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     ('127.0.0.1', 53863) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53871 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53872 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53873 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53871 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53876 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53873 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53872 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53877 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53873 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53877 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53877 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53873 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53872 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53871 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53876 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53877 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53873 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53876 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53871 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53872 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53879 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53873 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53872 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53879 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53876 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53881 - "OPTIONS /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "OPTIONS /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53886 - "OPTIONS /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53887 - "OPTIONS /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53887 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53887 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53887 - "OPTIONS /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "OPTIONS /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53887 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53886 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53881 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53881 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53886 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "OPTIONS /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53886 - "OPTIONS /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53886 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53886 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53886 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53884 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'api/routes_distribution.py'. Reloading...
+INFO:     Shutting down
+INFO:     connection closed
+INFO:     connection closed
+INFO:     Waiting for background tasks to complete. (CTRL+C to force quit)
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11303]
+INFO:     Started server process [13812]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     ('127.0.0.1', 53902) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 53904) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open

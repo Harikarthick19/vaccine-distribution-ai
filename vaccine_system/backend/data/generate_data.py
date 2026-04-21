@@ -35,7 +35,7 @@ DISTRICT_POPULATIONS = {
     "Tiruchirappalli": 2722000, "Salem": 3482000, "Tirunelveli": 3077000,
     "Tiruppur": 2479000, "Vellore": 3936000, "Erode": 2251000,
     "Thoothukudi": 1921000, "Dindigul": 2159000, "Thanjavur": 2405000,
-    "Ranipet": 1210000, "Sivaganga": 1339000, "Kanchipuram": 1166000,
+    "Ranipet": 1210000, "C": 1339000, "Kanchipuram": 1166000,
     "Namakkal": 1726000, "Cuddalore": 2605000, "Kanyakumari": 1870000,
     "Dharmapuri": 1506000, "Krishnagiri": 1883000, "Nagapattinam": 1616000,
     "Nilgiris": 735000, "Perambalur": 565000, "Pudukkottai": 1618000,
@@ -50,7 +50,7 @@ DISTRICT_DEV_INDEX = {d: round(random.uniform(0.5, 0.95), 2) for d in DISTRICTS}
 DISTRICT_DEV_INDEX["Chennai"] = 0.95
 DISTRICT_DEV_INDEX["Coimbatore"] = 0.90
 DISTRICT_DEV_INDEX["Ariyalur"] = 0.55
-DISTRICT_DEV_INDEX["Perambalur"] = 0.52
+DISTRICT_DEV_INDEX["Sivaganga"] = 0.55
 
 YEARS = list(range(2019, 2024))
 MONTHS = list(range(1, 13))

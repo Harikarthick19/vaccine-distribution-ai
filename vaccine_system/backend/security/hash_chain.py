@@ -47,15 +47,17 @@ def _compute_hash(previous_hash: str, event_data: str, timestamp: str) -> str:
     return hashlib.sha256(content.encode("utf-8")).hexdigest()
 
 
-def append_event(event_dict: Dict) -> Dict:
+def append_event(event_dict: Dict, user_id: str = "SYSTEM", role: str = "SYSTEM") -> Dict:
     """
     Append a new event to the hash chain.
 
-    Computes SHA-256 of (previous_hash + event_data + timestamp)
+    Computes SHA-256 of (previous_hash + event_data + timestamp + user_id)
     and appends the block to chain.json.
 
     Args:
         event_dict: Dictionary describing the logistics event.
+        user_id: Email or ID of the user performing the action.
+        role: Role of the user.
 
     Returns:
         dict: The new chain block with hash.
@@ -64,13 +66,18 @@ def append_event(event_dict: Dict) -> Dict:
     timestamp = datetime.datetime.utcnow().isoformat() + "Z"
     previous_hash = chain[-1]["hash"] if chain else "0" * 64
     event_data = json.dumps(event_dict, sort_keys=True, default=str)
-    block_hash = _compute_hash(previous_hash, event_data, timestamp)
+    
+    # Include user identity in the hash content
+    content = f"{previous_hash}{event_data}{timestamp}{user_id}{role}"
+    block_hash = hashlib.sha256(content.encode("utf-8")).hexdigest()
 
     block = {
         "index": len(chain),
         "timestamp": timestamp,
         "event_type": event_dict.get("event_type", "GENERIC"),
         "event_data": event_dict,
+        "user_id": user_id,
+        "role": role,
         "previous_hash": previous_hash,
         "hash": block_hash
     }
@@ -133,17 +140,17 @@ def get_chain() -> List[Dict]:
     return result
 
 
-def log_supply_restocked(hub_id: str, vaccine_type: str, doses: int) -> Dict:
+def log_supply_restocked(hub_id: str, vaccine_type: str, doses: int, user_id: str = "SYSTEM", role: str = "SYSTEM") -> Dict:
     """Log a supply restock event to the chain."""
     return append_event({
         "event_type": "SUPPLY_RESTOCKED",
         "hub_id": hub_id,
         "vaccine_type": vaccine_type,
         "doses": doses
-    })
+    }, user_id=user_id, role=role)
 
 
-def log_doses_dispatched(hub_id: str, district: str, vaccine_type: str, doses: int) -> Dict:
+def log_doses_dispatched(hub_id: str, district: str, vaccine_type: str, doses: int, user_id: str = "SYSTEM", role: str = "SYSTEM") -> Dict:
     """Log a dose dispatch event to the chain."""
     return append_event({
         "event_type": "DOSES_DISPATCHED",
@@ -151,7 +158,7 @@ def log_doses_dispatched(hub_id: str, district: str, vaccine_type: str, doses: i
         "destination_district": district,
         "vaccine_type": vaccine_type,
         "doses": doses
-    })
+    }, user_id=user_id, role=role)
 
 
 def log_temperature_breach(hub_id: str, temperature: float) -> Dict:
@@ -164,11 +171,49 @@ def log_temperature_breach(hub_id: str, temperature: float) -> Dict:
     })
 
 
-def log_record_accessed(record_id: str, role: str, action: str) -> Dict:
+def log_record_accessed(record_id: str, role: str, action: str, user_id: str = "SYSTEM") -> Dict:
     """Log a patient record access event to the chain."""
     return append_event({
         "event_type": "RECORD_ACCESSED",
         "record_id": record_id,
         "role": role,
         "action": action
+    }, user_id=user_id, role=role)
+
+
+def log_anomaly_detected(hub_id: str, vaccine_type: str, anomaly_score: float,
+                         detected_by: str, severity: str) -> Dict:
+    """Log an anomaly detection event (Isolation Forest / Autoencoder) to the chain."""
+    return append_event({
+        "event_type": "ANOMALY_DETECTED",
+        "hub_id": hub_id,
+        "vaccine_type": vaccine_type,
+        "anomaly_score": round(anomaly_score, 4),
+        "detected_by": detected_by,
+        "severity": severity
+    })
+
+
+def log_redistribution(from_hub: str, to_hub: str, doses: int,
+                       vaccine_type: str, reason: str = "FEFO redistribution", user_id: str = "SYSTEM", role: str = "SYSTEM") -> Dict:
+    """Log a cross-hub vaccine redistribution event to the chain."""
+    return append_event({
+        "event_type": "STOCK_REDISTRIBUTED",
+        "from_hub": from_hub,
+        "to_hub": to_hub,
+        "doses": doses,
+        "vaccine_type": vaccine_type,
+        "reason": reason
+    }, user_id=user_id, role=role)
+
+
+def log_patient_reminder(patient_id: str, district: str,
+                         vaccine_due: str, overdue_days: int) -> Dict:
+    """Log a patient vaccination reminder event to the chain."""
+    return append_event({
+        "event_type": "PATIENT_REMINDER_SENT",
+        "patient_id": patient_id,
+        "district": district,
+        "vaccine_due": vaccine_due,
+        "overdue_days": overdue_days
     })

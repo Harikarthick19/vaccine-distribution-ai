@@ -1,0 +1,28 @@
+
+> vaccine-dashboard@1.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 375 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+10:31:33 PM [vite] hmr update /src/App.jsx, /src/index.css
+10:40:41 PM [vite] hmr update /src/components/SecurityPanel.jsx, /src/index.css
+10:47:37 PM [vite] hmr update /src/context/AuthContext.jsx, /src/index.css
+10:47:37 PM [vite] hmr invalidate /src/context/AuthContext.jsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+10:47:37 PM [vite] hmr update /src/App.jsx, /src/index.css, /src/pages/Login.jsx, /src/components/DistributionTable.jsx, /src/components/SecurityPanel.jsx
+10:47:49 PM [vite] hmr update /src/App.jsx, /src/index.css, /src/context/AuthContext.jsx, /src/components/DistributionTable.jsx, /src/components/SecurityPanel.jsx
+10:47:50 PM [vite] hmr invalidate /src/context/AuthContext.jsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+10:47:50 PM [vite] hmr update /src/App.jsx, /src/index.css, /src/pages/Login.jsx, /src/components/DistributionTable.jsx, /src/components/SecurityPanel.jsx
+10:48:03 PM [vite] hmr update /src/pages/Login.jsx, /src/index.css
+10:48:21 PM [vite] hmr update /src/pages/Login.jsx, /src/index.css
+10:54:28 PM [vite] hmr update /src/components/DigitalTwin.jsx, /src/index.css
+10:54:42 PM [vite] hmr update /src/App.jsx, /src/index.css
+10:57:44 PM [vite] hmr update /src/App.jsx, /src/index.css
+10:57:54 PM [vite] hmr update /src/App.jsx, /src/index.css
+10:58:01 PM [vite] hmr update /src/App.jsx, /src/index.css, /src/context/AuthContext.jsx, /src/components/DistributionTable.jsx, /src/components/SecurityPanel.jsx
+10:58:01 PM [vite] hmr invalidate /src/context/AuthContext.jsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+10:58:01 PM [vite] hmr update /src/App.jsx, /src/index.css, /src/pages/Login.jsx, /src/components/DistributionTable.jsx, /src/components/SecurityPanel.jsx
+11:04:23 PM [vite] hmr update /src/components/SecurityPanel.jsx, /src/index.css
+11:14:18 PM [vite] hmr update /src/components/SecurityPanel.jsx, /src/index.css

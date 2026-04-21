@@ -93,15 +93,22 @@ app.add_middleware(
 )
 
 # Mount API routers
+# Mount API routers
 from api.routes_forecast import router as forecast_router
 from api.routes_distribution import router as distribution_router
 from api.routes_security import router as security_router
 from api.routes_dashboard import router as dashboard_router
+from api.routes_analytics import router as analytics_router
+from api.routes_auth import router as auth_router
+from api.routes_users import router as users_router
 
+app.include_router(auth_router, prefix="/api/auth", tags=["Auth"])
+app.include_router(users_router, prefix="/api/users", tags=["Users"])
 app.include_router(forecast_router, prefix="/api/forecast", tags=["Forecast"])
 app.include_router(distribution_router, prefix="/api/distribution", tags=["Distribution"])
 app.include_router(security_router, prefix="/api/security", tags=["Security"])
 app.include_router(dashboard_router, prefix="/api/dashboard", tags=["Dashboard"])
+app.include_router(analytics_router, prefix="/api/analytics", tags=["Analytics"])
 
 
 # ---------------------------------------------------------------------------
@@ -160,6 +167,14 @@ DEMO_SCRIPT = [
         "message": "Normal operations",
     },
     {
+        "event": "anomaly", "hub_id": "HUB_02",
+        "hub_name": "Coimbatore Regional Hub",
+        "severity": "HIGH",
+        "anomaly_score": 0.72,
+        "detected_by": "Isolation Forest",
+        "message": "⚠ Anomaly detected at HUB_02: Unusual stock pattern for OPV (score: 0.72)",
+    },
+    {
         "event": "sensor_update", "hub_id": "HUB_03",
         "hub_name": "Madurai South Hub",
         "temperature": 5.5, "stock_change": -180,
@@ -175,13 +190,29 @@ DEMO_SCRIPT = [
         "event": "alert", "hub_id": "HUB_02",
         "hub_name": "Coimbatore Regional Hub",
         "temperature": 9.2, "severity": "CRITICAL",
-        "message": "ALERT: Temperature breach at HUB_02! 9.2C exceeds cold chain limit (8C)!",
+        "message": "ALERT: Temperature breach at HUB_02! 9.2°C exceeds cold chain limit (8°C)!",
+    },
+    {
+        "event": "patient_reminder", "hub_id": "HUB_01",
+        "hub_name": "Chennai Central Hub",
+        "severity": "MEDIUM",
+        "patient_count": 14,
+        "message": "📋 14 patients in Chennai overdue for DPT_2 — reminder SMS dispatched",
     },
     {
         "event": "sensor_update", "hub_id": "HUB_05",
         "hub_name": "Salem North Hub",
         "temperature": 4.5, "stock_change": -120,
         "message": "Normal operations",
+    },
+    {
+        "event": "fefo_alert", "hub_id": "HUB_03",
+        "hub_name": "Madurai South Hub",
+        "severity": "HIGH",
+        "days_to_expiry": 8,
+        "doses": 3200,
+        "vaccine_type": "Measles",
+        "message": "🗓 FEFO Alert: 3,200 Measles doses at HUB_03 expire in 8 days — dispatch now!",
     },
     {
         "event": "sensor_update", "hub_id": "HUB_06",
@@ -193,7 +224,15 @@ DEMO_SCRIPT = [
         "event": "alert", "hub_id": "HUB_07",
         "hub_name": "Tirunelveli South Hub",
         "temperature": 7.8, "severity": "HIGH",
-        "message": "WARNING: HUB_07 approaching temperature limit: 7.8C - Monitoring closely",
+        "message": "WARNING: HUB_07 approaching temperature limit: 7.8°C — Monitoring closely",
+    },
+    {
+        "event": "route_optimized", "hub_id": "HUB_08",
+        "hub_name": "Thanjavur Delta Hub",
+        "severity": "LOW",
+        "distance_km": 142.5,
+        "cost_saved_inr": 3800,
+        "message": "🗺 Route optimized: HUB_08 → Nagapattinam — 142.5 km, ₹3,800 saved vs baseline",
     },
 ]
 

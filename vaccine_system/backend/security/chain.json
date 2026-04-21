@@ -59,5 +59,1022 @@
     },
     "previous_hash": "a602d5df063f82c0ddfb5dae2d919b5c568f539185ce706cca2c7336d2b0a6e7",
     "hash": "5581564c4a743c3e74173a32d19a28d17ec8c2321844504ced24d3f3157e0421"
+  },
+  {
+    "index": 5,
+    "timestamp": "2026-04-20T16:01:08.650253Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "write"
+    },
+    "previous_hash": "5581564c4a743c3e74173a32d19a28d17ec8c2321844504ced24d3f3157e0421",
+    "hash": "9450d8dc47e620e00de1759fd1a3ccaf56202982927341156121e65ec0351ec1"
+  },
+  {
+    "index": 6,
+    "timestamp": "2026-04-20T16:01:11.540450Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "previous_hash": "9450d8dc47e620e00de1759fd1a3ccaf56202982927341156121e65ec0351ec1",
+    "hash": "d0b34dec23bb6df8978201b2849bbc3338873c56c6eec1ae16e71a829cb9e5ea"
+  },
+  {
+    "index": 7,
+    "timestamp": "2026-04-20T16:28:29.733173Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "write"
+    },
+    "previous_hash": "d0b34dec23bb6df8978201b2849bbc3338873c56c6eec1ae16e71a829cb9e5ea",
+    "hash": "37ebb24f6b8911bf38c64f8ac145a9a587dcb197afdd1b3fc1b8d260c40b9f67"
+  },
+  {
+    "index": 8,
+    "timestamp": "2026-04-20T16:28:33.310107Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "previous_hash": "37ebb24f6b8911bf38c64f8ac145a9a587dcb197afdd1b3fc1b8d260c40b9f67",
+    "hash": "ae4de171b11c3f1d0d680b9c2f6d950473c0387789012bbaa3a31ae599a65a29"
+  },
+  {
+    "index": 9,
+    "timestamp": "2026-04-20T16:37:32.465288Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "write"
+    },
+    "previous_hash": "ae4de171b11c3f1d0d680b9c2f6d950473c0387789012bbaa3a31ae599a65a29",
+    "hash": "311dfc390a8944e31ed5249142430f7896fbd7be57157cdda2fba95b8f209791"
+  },
+  {
+    "index": 10,
+    "timestamp": "2026-04-20T16:37:34.554670Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "previous_hash": "311dfc390a8944e31ed5249142430f7896fbd7be57157cdda2fba95b8f209791",
+    "hash": "75274fb5d056a33b099175cf22b4fcb4b039beb166d0f4b5541381f3ec843f01"
+  },
+  {
+    "index": 11,
+    "timestamp": "2026-04-20T16:37:39.920312Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "logistics_officer",
+      "action": "read_denied"
+    },
+    "previous_hash": "75274fb5d056a33b099175cf22b4fcb4b039beb166d0f4b5541381f3ec843f01",
+    "hash": "8426fdeaa6010015390b473ce315655eb10c0a076ab6c0133503b715b055ae23"
+  },
+  {
+    "index": 12,
+    "timestamp": "2026-04-20T16:37:43.702772Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "previous_hash": "8426fdeaa6010015390b473ce315655eb10c0a076ab6c0133503b715b055ae23",
+    "hash": "efed6a0a97e235eb9ec2f84d1516103a8653621cbe9ebdc4ef39c5bfa22ff02b"
+  },
+  {
+    "index": 13,
+    "timestamp": "2026-04-20T16:37:46.370628Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "read"
+    },
+    "previous_hash": "efed6a0a97e235eb9ec2f84d1516103a8653621cbe9ebdc4ef39c5bfa22ff02b",
+    "hash": "d6b8a8f7b8382649174da15466199dacdc52522b0e5a7b87a1ef08b4dca9b509"
+  },
+  {
+    "index": 14,
+    "timestamp": "2026-04-20T16:37:47.125375Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "read"
+    },
+    "previous_hash": "d6b8a8f7b8382649174da15466199dacdc52522b0e5a7b87a1ef08b4dca9b509",
+    "hash": "8b59db3a17d0fe3191c75a9a90c97272153225ac13aede1b31ce6306f0fc449f"
+  },
+  {
+    "index": 15,
+    "timestamp": "2026-04-20T16:37:49.587667Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "viewer",
+      "action": "read"
+    },
+    "previous_hash": "8b59db3a17d0fe3191c75a9a90c97272153225ac13aede1b31ce6306f0fc449f",
+    "hash": "0222e9912b245e31194f5c0d67e84c9404fd3834a39dbadc1eb9f8e4ab1f741f"
+  },
+  {
+    "index": 16,
+    "timestamp": "2026-04-20T16:37:50.421129Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "viewer",
+      "action": "read"
+    },
+    "previous_hash": "0222e9912b245e31194f5c0d67e84c9404fd3834a39dbadc1eb9f8e4ab1f741f",
+    "hash": "035c1646b1f23509f8fcd93409bdb2d1948e7718781f295236fce43917901e11"
+  },
+  {
+    "index": 17,
+    "timestamp": "2026-04-20T16:37:53.670698Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "logistics_officer",
+      "action": "read_denied"
+    },
+    "previous_hash": "035c1646b1f23509f8fcd93409bdb2d1948e7718781f295236fce43917901e11",
+    "hash": "c4447a31051d13597a1ed1a4e8e9714d998080d4ee46ecb08c562381d4e66aa1"
+  },
+  {
+    "index": 18,
+    "timestamp": "2026-04-20T16:37:59.825010Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "logistics_officer",
+      "action": "read_denied"
+    },
+    "previous_hash": "c4447a31051d13597a1ed1a4e8e9714d998080d4ee46ecb08c562381d4e66aa1",
+    "hash": "de5087bc36972b06adb0997576874f5ef671ed8f546b5673f9d26df16370c463"
+  },
+  {
+    "index": 19,
+    "timestamp": "2026-04-20T16:38:02.254870Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "logistics_officer",
+      "action": "read_denied"
+    },
+    "previous_hash": "de5087bc36972b06adb0997576874f5ef671ed8f546b5673f9d26df16370c463",
+    "hash": "f145a6b848abbaaa76d6e4e90d6aadd8de94b8d3e6ac23c5c55c78d7d142463b"
+  },
+  {
+    "index": 20,
+    "timestamp": "2026-04-20T16:38:06.870725Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "previous_hash": "f145a6b848abbaaa76d6e4e90d6aadd8de94b8d3e6ac23c5c55c78d7d142463b",
+    "hash": "396cad707c8b4dd3b5f519a3ff960e610952e091b222bda97439ff5c4b6e7e2b"
+  },
+  {
+    "index": 21,
+    "timestamp": "2026-04-20T16:38:09.736351Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "logistics_officer",
+      "action": "read_denied"
+    },
+    "previous_hash": "396cad707c8b4dd3b5f519a3ff960e610952e091b222bda97439ff5c4b6e7e2b",
+    "hash": "64eaee73475f4af8912d37fd286f91bad2e6aec79a3d5ed5aabab63a61bd112a"
+  },
+  {
+    "index": 22,
+    "timestamp": "2026-04-20T16:39:11.458800Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "write"
+    },
+    "previous_hash": "64eaee73475f4af8912d37fd286f91bad2e6aec79a3d5ed5aabab63a61bd112a",
+    "hash": "038c0bedefab4c8d327dafd4040acb809d849ff10115b4a72de1e3ebf1c09b1c"
+  },
+  {
+    "index": 23,
+    "timestamp": "2026-04-20T16:39:12.545211Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "previous_hash": "038c0bedefab4c8d327dafd4040acb809d849ff10115b4a72de1e3ebf1c09b1c",
+    "hash": "8fa70d7dbb52a4aa0d2dd3bc1760a672b974aaf63f3447c1dfab98f307e17a6f"
+  },
+  {
+    "index": 24,
+    "timestamp": "2026-04-20T16:43:47.786197Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "write"
+    },
+    "previous_hash": "8fa70d7dbb52a4aa0d2dd3bc1760a672b974aaf63f3447c1dfab98f307e17a6f",
+    "hash": "9ce807ac4dca369d0642b157e5a990c612ff371a3a9fa690578f16c1e5025348"
+  },
+  {
+    "index": 25,
+    "timestamp": "2026-04-20T16:43:49.440604Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "previous_hash": "9ce807ac4dca369d0642b157e5a990c612ff371a3a9fa690578f16c1e5025348",
+    "hash": "49e97bed2f3bb534b70f5919b7aaea653661f8eb73e49c7ea27799d9d4368412"
+  },
+  {
+    "index": 26,
+    "timestamp": "2026-04-20T16:47:34.972094Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "write"
+    },
+    "previous_hash": "49e97bed2f3bb534b70f5919b7aaea653661f8eb73e49c7ea27799d9d4368412",
+    "hash": "f7d1ca10239bac7ed30924186fa53585c80ffcf92a2c830be10188c15228298e"
+  },
+  {
+    "index": 27,
+    "timestamp": "2026-04-20T16:47:35.949842Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "previous_hash": "f7d1ca10239bac7ed30924186fa53585c80ffcf92a2c830be10188c15228298e",
+    "hash": "7b6aaf1224a3d1f3ec1c2d09f97a5af4a0d5ed09e00cc4c858181ef84ce2902f"
+  },
+  {
+    "index": 28,
+    "timestamp": "2026-04-20T16:47:39.193711Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "logistics_officer",
+      "action": "read_denied"
+    },
+    "previous_hash": "7b6aaf1224a3d1f3ec1c2d09f97a5af4a0d5ed09e00cc4c858181ef84ce2902f",
+    "hash": "afa96e642df8a3bf360362f843c00da0d31cff0f343552de6adf5cbc529a69d9"
+  },
+  {
+    "index": 29,
+    "timestamp": "2026-04-20T16:57:52.810782Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "afa96e642df8a3bf360362f843c00da0d31cff0f343552de6adf5cbc529a69d9",
+    "hash": "a7297945781cb47db36296ec17d79fb741a0e7dec18688e0609d210077007510"
+  },
+  {
+    "index": 30,
+    "timestamp": "2026-04-20T17:02:37.804986Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "a7297945781cb47db36296ec17d79fb741a0e7dec18688e0609d210077007510",
+    "hash": "c3ee1a414671f11b7e62ac7e65840a61d465767cf2ec230850887a725c77bed7"
+  },
+  {
+    "index": 31,
+    "timestamp": "2026-04-20T17:03:16.132279Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "write"
+    },
+    "user_id": "admin@vaxai.ai",
+    "role": "admin",
+    "previous_hash": "c3ee1a414671f11b7e62ac7e65840a61d465767cf2ec230850887a725c77bed7",
+    "hash": "2bd02b683b720243395950e87a7c9b56d37074adef200ae3d04d88d27ffcbdf7"
+  },
+  {
+    "index": 32,
+    "timestamp": "2026-04-20T17:03:38.574793Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "2bd02b683b720243395950e87a7c9b56d37074adef200ae3d04d88d27ffcbdf7",
+    "hash": "a25077d6dcb759d991b1b2b4fec34cb0ba2efbb27489ebe0c4c1b44238be1f05"
+  },
+  {
+    "index": 33,
+    "timestamp": "2026-04-20T17:04:06.669780Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "doctor_chennai@vaxai.ai",
+      "role": "doctor",
+      "message": "User Dr. Ramesh (Chennai) logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "a25077d6dcb759d991b1b2b4fec34cb0ba2efbb27489ebe0c4c1b44238be1f05",
+    "hash": "7359d0a88dba5503f5fe2999f5d17e1e6597f93538f5c4aad2b0f5559e2ea6c6"
+  },
+  {
+    "index": 34,
+    "timestamp": "2026-04-20T17:04:39.503670Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "write"
+    },
+    "user_id": "doctor_chennai@vaxai.ai",
+    "role": "doctor",
+    "previous_hash": "7359d0a88dba5503f5fe2999f5d17e1e6597f93538f5c4aad2b0f5559e2ea6c6",
+    "hash": "6bd7e9c9f81d8b4e0f844e0394d3664ce84835c6ab9e12029e54fc599f0b4d43"
+  },
+  {
+    "index": 35,
+    "timestamp": "2026-04-20T17:04:41.277000Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "user_id": "doctor_chennai@vaxai.ai",
+    "role": "doctor",
+    "previous_hash": "6bd7e9c9f81d8b4e0f844e0394d3664ce84835c6ab9e12029e54fc599f0b4d43",
+    "hash": "e80feae68575c537040bac2cc027b96eae33cf413d47f7d1ad5c9577c7cbf41b"
+  },
+  {
+    "index": 36,
+    "timestamp": "2026-04-20T17:04:59.808048Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "logistics@vaxai.ai",
+      "role": "logistics_officer",
+      "message": "User Arun Kumar logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "e80feae68575c537040bac2cc027b96eae33cf413d47f7d1ad5c9577c7cbf41b",
+    "hash": "3d470b7b83e48125d84139721a85a2dcb4a7281fda3980ddf9cba1a7d7b1dcec"
+  },
+  {
+    "index": 37,
+    "timestamp": "2026-04-20T17:05:16.354196Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "viewer@vaxai.ai",
+      "role": "viewer",
+      "message": "User External Observer logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "3d470b7b83e48125d84139721a85a2dcb4a7281fda3980ddf9cba1a7d7b1dcec",
+    "hash": "a43339853ebfccfcd89d72a15f4e1fe4ca80186e829f8195f938ce08c2a79c76"
+  },
+  {
+    "index": 38,
+    "timestamp": "2026-04-20T17:10:37.805836Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "doctor_chennai@vaxai.ai",
+      "role": "doctor",
+      "message": "User Dr. Ramesh (Chennai) logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "a43339853ebfccfcd89d72a15f4e1fe4ca80186e829f8195f938ce08c2a79c76",
+    "hash": "b426eef0e6f81481c2cf986edee91e1962e22206c5f4945def1555177475a9a6"
+  },
+  {
+    "index": 39,
+    "timestamp": "2026-04-20T17:11:27.313746Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "b426eef0e6f81481c2cf986edee91e1962e22206c5f4945def1555177475a9a6",
+    "hash": "0a96e69af41550bbe63ab0a444e5fcfb8bed2fa99b79a8afce52e40f2b1ed334"
+  },
+  {
+    "index": 40,
+    "timestamp": "2026-04-20T17:13:48.350085Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "0a96e69af41550bbe63ab0a444e5fcfb8bed2fa99b79a8afce52e40f2b1ed334",
+    "hash": "3334355236de4297dac70aa125a67100fcaf01c5a83c529e0cd8aa469f115af5"
+  },
+  {
+    "index": 41,
+    "timestamp": "2026-04-20T17:28:46.159640Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "doctor_chennai@vaxai.ai",
+      "role": "doctor",
+      "message": "User Dr. Ramesh (Chennai) logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "3334355236de4297dac70aa125a67100fcaf01c5a83c529e0cd8aa469f115af5",
+    "hash": "9315565bb0c468781a4ba487d0eb6837b61287027c706deb94732290d3960c1b"
+  },
+  {
+    "index": 42,
+    "timestamp": "2026-04-20T17:28:53.849831Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "write"
+    },
+    "user_id": "doctor_chennai@vaxai.ai",
+    "role": "doctor",
+    "previous_hash": "9315565bb0c468781a4ba487d0eb6837b61287027c706deb94732290d3960c1b",
+    "hash": "b825ac420d1554682325828576b30835989fe2066a86a47192777f81b29c314b"
+  },
+  {
+    "index": 43,
+    "timestamp": "2026-04-20T17:28:55.172405Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "user_id": "doctor_chennai@vaxai.ai",
+    "role": "doctor",
+    "previous_hash": "b825ac420d1554682325828576b30835989fe2066a86a47192777f81b29c314b",
+    "hash": "8e0bfbb4fc08bbb7b17acda43ce33a82341ba7b1d4e1fd0a8b067cdf58948eea"
+  },
+  {
+    "index": 44,
+    "timestamp": "2026-04-20T17:29:26.349822Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "doctor_chennai@vaxai.ai",
+      "role": "doctor",
+      "message": "User Dr. Ramesh (Chennai) logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "8e0bfbb4fc08bbb7b17acda43ce33a82341ba7b1d4e1fd0a8b067cdf58948eea",
+    "hash": "06c1adcf082b3afe60220aaf7a904b80963f4437546ca1d9d473f619cbf5b777"
+  },
+  {
+    "index": 45,
+    "timestamp": "2026-04-20T17:30:09.348395Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "06c1adcf082b3afe60220aaf7a904b80963f4437546ca1d9d473f619cbf5b777",
+    "hash": "492504920b7d11d7cb70c3c7f015c032350c30e9260a4ffa931f8bf216657ab1"
+  },
+  {
+    "index": 46,
+    "timestamp": "2026-04-20T17:34:40.468160Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "write"
+    },
+    "user_id": "admin@vaxai.ai",
+    "role": "admin",
+    "previous_hash": "492504920b7d11d7cb70c3c7f015c032350c30e9260a4ffa931f8bf216657ab1",
+    "hash": "25750b7bb9377763c3ec50fc5ae65e35f61172ad75589ecb818f67d9f9387b12"
+  },
+  {
+    "index": 47,
+    "timestamp": "2026-04-20T17:34:48.506568Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0041",
+      "role": "admin",
+      "action": "write"
+    },
+    "user_id": "admin@vaxai.ai",
+    "role": "admin",
+    "previous_hash": "25750b7bb9377763c3ec50fc5ae65e35f61172ad75589ecb818f67d9f9387b12",
+    "hash": "203f7476b093fa2dce89a18ef19471e8dcac429a5fd6ce4831fff96c377701d3"
+  },
+  {
+    "index": 48,
+    "timestamp": "2026-04-20T17:34:51.218323Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0041",
+      "role": "admin",
+      "action": "read"
+    },
+    "user_id": "admin@vaxai.ai",
+    "role": "admin",
+    "previous_hash": "203f7476b093fa2dce89a18ef19471e8dcac429a5fd6ce4831fff96c377701d3",
+    "hash": "4a37645cc994bf77854f6461bc2f16594d039c13b4b53061f0ee43d913d0e926"
+  },
+  {
+    "index": 49,
+    "timestamp": "2026-04-20T17:35:05.312414Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0041",
+      "role": "admin",
+      "action": "write"
+    },
+    "user_id": "admin@vaxai.ai",
+    "role": "admin",
+    "previous_hash": "4a37645cc994bf77854f6461bc2f16594d039c13b4b53061f0ee43d913d0e926",
+    "hash": "aa0e49398ddd722a8332cbfe670a02aa2bcc3223ec5fddca5d1fbe2c5527b2ac"
+  },
+  {
+    "index": 50,
+    "timestamp": "2026-04-20T17:35:12.897755Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0041",
+      "role": "admin",
+      "action": "read"
+    },
+    "user_id": "admin@vaxai.ai",
+    "role": "admin",
+    "previous_hash": "aa0e49398ddd722a8332cbfe670a02aa2bcc3223ec5fddca5d1fbe2c5527b2ac",
+    "hash": "5f1b4be03df28fd4adb9144842bdcffe3e03980c9760fe88c415066b9f876acf"
+  },
+  {
+    "index": 51,
+    "timestamp": "2026-04-20T17:36:35.472162Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "viewer@vaxai.ai",
+      "role": "viewer",
+      "message": "User External Observer logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "5f1b4be03df28fd4adb9144842bdcffe3e03980c9760fe88c415066b9f876acf",
+    "hash": "a1afb4edeb9dc62817b1902c6936f7a9b789a5c97481c711a692b4eb4c04654b"
+  },
+  {
+    "index": 52,
+    "timestamp": "2026-04-20T17:37:04.418606Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "a1afb4edeb9dc62817b1902c6936f7a9b789a5c97481c711a692b4eb4c04654b",
+    "hash": "50d15c0451ea755226993122f9ca093990edd5e3dc199b24720e3e9b794612f5"
+  },
+  {
+    "index": 53,
+    "timestamp": "2026-04-20T17:42:19.930730Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "doctor_chennai@vaxai.ai",
+      "role": "doctor",
+      "message": "User Dr. Ramesh (Chennai) logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "50d15c0451ea755226993122f9ca093990edd5e3dc199b24720e3e9b794612f5",
+    "hash": "0505fd3876e30d409fbd282ac92d1d1047b266793082cc8ea5b7ee0a1f4200e8"
+  },
+  {
+    "index": 54,
+    "timestamp": "2026-04-20T17:42:40.391270Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "write"
+    },
+    "user_id": "doctor_chennai@vaxai.ai",
+    "role": "doctor",
+    "previous_hash": "0505fd3876e30d409fbd282ac92d1d1047b266793082cc8ea5b7ee0a1f4200e8",
+    "hash": "1a4afe78ad1ff1ace2c51c503d5d8423257b72460688a9aecb1b121634c389c4"
+  },
+  {
+    "index": 55,
+    "timestamp": "2026-04-20T17:42:44.384511Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "user_id": "doctor_chennai@vaxai.ai",
+    "role": "doctor",
+    "previous_hash": "1a4afe78ad1ff1ace2c51c503d5d8423257b72460688a9aecb1b121634c389c4",
+    "hash": "7fb0e45d72f3d610839937a7f6e92bb2c043c0a5cbe042e6aa81b4bd949b2b28"
+  },
+  {
+    "index": 56,
+    "timestamp": "2026-04-20T17:43:03.033781Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "",
+      "role": "doctor",
+      "action": "read"
+    },
+    "user_id": "doctor_chennai@vaxai.ai",
+    "role": "doctor",
+    "previous_hash": "7fb0e45d72f3d610839937a7f6e92bb2c043c0a5cbe042e6aa81b4bd949b2b28",
+    "hash": "fc55b5c1d734f56ba22f7f914e3ceba3499a4f7b9ef8193d93122b7b06f9fb77"
+  },
+  {
+    "index": 57,
+    "timestamp": "2026-04-21T03:49:45.618696Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "fc55b5c1d734f56ba22f7f914e3ceba3499a4f7b9ef8193d93122b7b06f9fb77",
+    "hash": "ebf52e2ce11686a23741f611524f335655bf42f1704ed6f974da618ff2f6cecf"
+  },
+  {
+    "index": 58,
+    "timestamp": "2026-04-21T03:53:43.727399Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "write"
+    },
+    "user_id": "admin@vaxai.ai",
+    "role": "admin",
+    "previous_hash": "ebf52e2ce11686a23741f611524f335655bf42f1704ed6f974da618ff2f6cecf",
+    "hash": "b561402eff42f4d9fea33cfb18a927dd3fe1a65d44ce849da0f3c975ffddf0bc"
+  },
+  {
+    "index": 59,
+    "timestamp": "2026-04-21T03:53:45.348634Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "read"
+    },
+    "user_id": "admin@vaxai.ai",
+    "role": "admin",
+    "previous_hash": "b561402eff42f4d9fea33cfb18a927dd3fe1a65d44ce849da0f3c975ffddf0bc",
+    "hash": "539a3dfbd01e5aa2ba71480be7d2818fb6bdc124913a25f69aa1b88ec40c9ba3"
+  },
+  {
+    "index": 60,
+    "timestamp": "2026-04-21T03:55:21.047286Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "doctor_chennai@vaxai.ai",
+      "role": "doctor",
+      "message": "User Dr. Ramesh (Chennai) logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "539a3dfbd01e5aa2ba71480be7d2818fb6bdc124913a25f69aa1b88ec40c9ba3",
+    "hash": "1471c71b81f80f6a634ec4a87bade44ee49faa1de49e6748fd9ca3bc65216dfb"
+  },
+  {
+    "index": 61,
+    "timestamp": "2026-04-21T03:56:54.900107Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "viewer@vaxai.ai",
+      "role": "viewer",
+      "message": "User External Observer logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "1471c71b81f80f6a634ec4a87bade44ee49faa1de49e6748fd9ca3bc65216dfb",
+    "hash": "6331637d0acc853c2ead0f99dcc545afb3fd244f1907d79bfdb040c9aaf0428d"
+  },
+  {
+    "index": 62,
+    "timestamp": "2026-04-21T03:58:38.540766Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "6331637d0acc853c2ead0f99dcc545afb3fd244f1907d79bfdb040c9aaf0428d",
+    "hash": "a801322377e49236e49a6e514e26bc2340cb072208693a0a39677aa031800df7"
+  },
+  {
+    "index": 63,
+    "timestamp": "2026-04-21T04:07:50.007474Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "doctor_chennai@vaxai.ai",
+      "role": "doctor",
+      "message": "User Dr. Ramesh (Chennai) logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "a801322377e49236e49a6e514e26bc2340cb072208693a0a39677aa031800df7",
+    "hash": "358664176ab1caadfb82f02f5c3076ae076c79bea3030cb0eaef54e8e36b621d"
+  },
+  {
+    "index": 64,
+    "timestamp": "2026-04-21T04:08:31.939448Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "write"
+    },
+    "user_id": "doctor_chennai@vaxai.ai",
+    "role": "doctor",
+    "previous_hash": "358664176ab1caadfb82f02f5c3076ae076c79bea3030cb0eaef54e8e36b621d",
+    "hash": "620ab2a3e51babe1eecc2f9c98f5373a82a58ce20af895d095208457cc8629d3"
+  },
+  {
+    "index": 65,
+    "timestamp": "2026-04-21T04:08:32.177655Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "write"
+    },
+    "user_id": "doctor_chennai@vaxai.ai",
+    "role": "doctor",
+    "previous_hash": "620ab2a3e51babe1eecc2f9c98f5373a82a58ce20af895d095208457cc8629d3",
+    "hash": "78d8b0e1873bc8feb0a789599af6d5c95912304bd8cb4336f057b6aaeb111c42"
+  },
+  {
+    "index": 66,
+    "timestamp": "2026-04-21T04:08:56.460270Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "doctor",
+      "action": "read"
+    },
+    "user_id": "doctor_chennai@vaxai.ai",
+    "role": "doctor",
+    "previous_hash": "78d8b0e1873bc8feb0a789599af6d5c95912304bd8cb4336f057b6aaeb111c42",
+    "hash": "9da8b0fa5f829624a0969970de89fcf0a3cf0f02f16c75ecd32d03e180cd4c01"
+  },
+  {
+    "index": 67,
+    "timestamp": "2026-04-21T04:10:02.918047Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "doctor_chennai@vaxai.ai",
+      "role": "doctor",
+      "message": "User Dr. Ramesh (Chennai) logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "9da8b0fa5f829624a0969970de89fcf0a3cf0f02f16c75ecd32d03e180cd4c01",
+    "hash": "a9d767e6beea4f1a49eb828f97aaf6f79d350f23204cd6df66610d68d71a9f7e"
+  },
+  {
+    "index": 68,
+    "timestamp": "2026-04-21T04:10:12.166376Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "a9d767e6beea4f1a49eb828f97aaf6f79d350f23204cd6df66610d68d71a9f7e",
+    "hash": "3409d485677e1949b522bcecf06b8b024b69ae7b25c3779c812555e0f6860c95"
+  },
+  {
+    "index": 69,
+    "timestamp": "2026-04-21T04:17:08.344722Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "P_001",
+      "role": "admin",
+      "action": "write"
+    },
+    "user_id": "admin@sys.com",
+    "role": "admin",
+    "previous_hash": "3409d485677e1949b522bcecf06b8b024b69ae7b25c3779c812555e0f6860c95",
+    "hash": "ab287fc9f3376db9ca0493e3112706e2c9abe4f836b4fefa959d27464d357cfb"
+  },
+  {
+    "index": 70,
+    "timestamp": "2026-04-21T04:31:42.668562Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "write"
+    },
+    "user_id": "admin@vaxai.ai",
+    "role": "admin",
+    "previous_hash": "ab287fc9f3376db9ca0493e3112706e2c9abe4f836b4fefa959d27464d357cfb",
+    "hash": "222442244d49413cbb0bd13222f9b4ebc545066b5389ba21932258716f2349e8"
+  },
+  {
+    "index": 71,
+    "timestamp": "2026-04-21T04:31:56.599239Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "write"
+    },
+    "user_id": "admin@vaxai.ai",
+    "role": "admin",
+    "previous_hash": "222442244d49413cbb0bd13222f9b4ebc545066b5389ba21932258716f2349e8",
+    "hash": "ad3f82531e012c3985760f3f58741acd5e1b63d3826185ab8f8b5cf4544890a3"
+  },
+  {
+    "index": 72,
+    "timestamp": "2026-04-21T04:31:56.614937Z",
+    "event_type": "RECORD_ACCESSED",
+    "event_data": {
+      "event_type": "RECORD_ACCESSED",
+      "record_id": "PAT_0042",
+      "role": "admin",
+      "action": "read"
+    },
+    "user_id": "admin@vaxai.ai",
+    "role": "admin",
+    "previous_hash": "ad3f82531e012c3985760f3f58741acd5e1b63d3826185ab8f8b5cf4544890a3",
+    "hash": "60257b906f93b8ba0bf61b9dd36fc4726ba55834f4686f9bf0d7ccdf8e05a783"
+  },
+  {
+    "index": 73,
+    "timestamp": "2026-04-21T04:46:15.806218Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "60257b906f93b8ba0bf61b9dd36fc4726ba55834f4686f9bf0d7ccdf8e05a783",
+    "hash": "232a37515c6de85736ddaef7bb0490a5cd10ba1ad3e19ebad63b41bf90e2c8ab"
+  },
+  {
+    "index": 74,
+    "timestamp": "2026-04-21T04:46:30.401605Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "doctor_chennai@vaxai.ai",
+      "role": "doctor",
+      "message": "User Dr. Ramesh (Chennai) logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "232a37515c6de85736ddaef7bb0490a5cd10ba1ad3e19ebad63b41bf90e2c8ab",
+    "hash": "aea2486dddb21d16cf3218f464a7c14f00ba99ec54397f1e665766f5556ff46f"
+  },
+  {
+    "index": 75,
+    "timestamp": "2026-04-21T06:35:24.079958Z",
+    "event_type": "USER_LOGIN",
+    "event_data": {
+      "event_type": "USER_LOGIN",
+      "email": "admin@vaxai.ai",
+      "role": "admin",
+      "message": "User Super Admin logged in successfully"
+    },
+    "user_id": "SYSTEM",
+    "role": "SYSTEM",
+    "previous_hash": "aea2486dddb21d16cf3218f464a7c14f00ba99ec54397f1e665766f5556ff46f",
+    "hash": "4a37f3b7095f968a6083938a9d174c79cd122ff1e452c0a30c6efad775381b42"
   }
 ]

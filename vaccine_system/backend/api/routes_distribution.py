@@ -4,8 +4,9 @@ Distribution API routes for RL dispatch planning and hub inventory.
 
 import datetime
 from pathlib import Path
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Depends
 from pydantic import BaseModel
+from security.auth import get_current_user, PermissionChecker
 
 router = APIRouter()
 DATA_DIR = Path(__file__).parent.parent / "data"
@@ -21,7 +22,7 @@ class DispatchConfirmation(BaseModel):
 
 
 @router.get("/dispatch-plan", summary="Get RL-optimized vaccine dispatch plan")
-async def get_dispatch_plan():
+async def get_dispatch_plan(current_user: dict = Depends(get_current_user)):
     """
     Return the RL-agent-generated vaccine distribution plan.
 
@@ -45,7 +46,7 @@ async def get_dispatch_plan():
 
 
 @router.get("/hub-inventory", summary="Get current stock levels for all hubs")
-async def get_hub_inventory():
+async def get_hub_inventory(current_user: dict = Depends(get_current_user)):
     """
     Return live inventory state for all 8 storage hubs.
 
@@ -77,7 +78,7 @@ async def get_hub_inventory():
 
 
 @router.get("/alerts", summary="Get active near-expiry and stockout alerts")
-async def get_alerts():
+async def get_alerts(current_user: dict = Depends(get_current_user)):
     """
     Return list of active alerts for near-expiry stock and potential stockouts.
 
@@ -161,7 +162,7 @@ async def get_alerts():
 
 
 @router.post("/confirm", summary="Confirm a dispatch order and log to audit trail")
-async def confirm_dispatch(order: DispatchConfirmation):
+async def confirm_dispatch(order: DispatchConfirmation, current_user: dict = Depends(PermissionChecker("distribution:write"))):
     """
     Confirm a vaccine dispatch order and log it to the tamper-proof hash chain.
 
@@ -177,7 +178,9 @@ async def confirm_dispatch(order: DispatchConfirmation):
             hub_id=order.hub_id,
             district=order.destination_district,
             vaccine_type=order.vaccine_type,
-            doses=order.doses
+            doses=order.doses,
+            user_id=current_user["email"],
+            role=current_user["role"]
         )
         return {
             "status": "confirmed",

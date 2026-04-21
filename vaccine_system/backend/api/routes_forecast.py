@@ -4,14 +4,15 @@ Forecast API routes for demand prediction and risk assessment.
 
 import pickle
 from pathlib import Path
-from fastapi import APIRouter, HTTPException, BackgroundTasks
+from fastapi import APIRouter, HTTPException, BackgroundTasks, Depends
+from security.auth import get_current_user, PermissionChecker
 
 router = APIRouter()
 MODELS_DIR = Path(__file__).parent.parent / "models" / "saved"
 
 
 @router.get("/demand", summary="Predict district-wise vaccine demand for next 6 months")
-async def get_demand_forecast(months_ahead: int = 6):
+async def get_demand_forecast(months_ahead: int = 6, current_user: dict = Depends(get_current_user)):
     """
     Return predicted vaccine demand for each Tamil Nadu district.
 
@@ -25,6 +26,14 @@ async def get_demand_forecast(months_ahead: int = 6):
         from models.demand_forecaster import predict_demand
         result = predict_demand(months_ahead=months_ahead)
         confidence = result.pop("confidence", 0.87)
+
+        # ABAC: Filter by district if role is doctor
+        if current_user["role"] == "doctor":
+            dist = current_user.get("assigned_district")
+            if not dist:
+                raise HTTPException(status_code=403, detail="No district assigned to doctor account")
+            result = {dist: result.get(dist, [0]*months_ahead)}
+
         months_labels = [f"Month+{i+1}" for i in range(months_ahead)]
         return {
             "status": "success",
@@ -38,7 +47,7 @@ async def get_demand_forecast(months_ahead: int = 6):
 
 
 @router.get("/risk-zones", summary="Get districts at high risk of vaccine shortage")
-async def get_risk_zones():
+async def get_risk_zones(current_user: dict = Depends(get_current_user)):
     """
     Identify districts where predicted demand significantly exceeds current supply.
 
@@ -48,6 +57,15 @@ async def get_risk_zones():
     try:
         from models.demand_forecaster import get_risk_zones
         zones = get_risk_zones()
+
+        # ABAC: Filter by district if role is doctor
+        if current_user["role"] == "doctor":
+            dist = current_user.get("assigned_district")
+            if dist:
+                zones = [z for z in zones if z["district"] == dist]
+            else:
+                zones = []
+
         return {
             "status": "success",
             "total_zones": len(zones),
@@ -61,7 +79,7 @@ async def get_risk_zones():
 
 
 @router.get("/training-history", summary="Return LSTM training loss history")
-async def get_training_history():
+async def get_training_history(current_user: dict = Depends(get_current_user)):
     """
     Return the saved LSTM training loss curves.
 
@@ -96,7 +114,7 @@ async def get_training_history():
 
 
 @router.post("/retrain", summary="Retrain LSTM model on latest data")
-async def retrain_model(background_tasks: BackgroundTasks):
+async def retrain_model(background_tasks: BackgroundTasks, current_user: dict = Depends(PermissionChecker("admin"))):
     """
     Trigger retraining of the LSTM demand forecasting model.
     Runs in background to avoid blocking the API.

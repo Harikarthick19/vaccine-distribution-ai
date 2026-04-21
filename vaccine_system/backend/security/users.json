@@ -1,0 +1,37 @@
+[
+  {
+    "email": "admin@vaxai.ai",
+    "password_hash": "$2b$12$iT4Cu0JhVa8sgXtAd6l8D.4JbwUgKbKRpSHmIpqsVj/VbhNdtSWlO",
+    "role": "admin",
+    "name": "Super Admin",
+    "assigned_district": null
+  },
+  {
+    "email": "doctor_chennai@vaxai.ai",
+    "password_hash": "$2b$12$Vrjm66zy8IfEYgxMfreLSeeJluxnJXIrzyOuDN/8Tfz17dfrNO8FK",
+    "role": "doctor",
+    "name": "Dr. Ramesh (Chennai)",
+    "assigned_district": "Chennai"
+  },
+  {
+    "email": "doctor_madurai@vaxai.ai",
+    "password_hash": "$2b$12$Vrjm66zy8IfEYgxMfreLSeeJluxnJXIrzyOuDN/8Tfz17dfrNO8FK",
+    "role": "doctor",
+    "name": "Dr. Lakshmi (Madurai)",
+    "assigned_district": "Madurai"
+  },
+  {
+    "email": "logistics@vaxai.ai",
+    "password_hash": "$2b$12$fk32/vMMCZXJCCqlxitcluTVMw2jidhAV87ULvICKSRIfwB0nHpF.",
+    "role": "logistics_officer",
+    "name": "Arun Kumar",
+    "assigned_district": null
+  },
+  {
+    "email": "viewer@vaxai.ai",
+    "password_hash": "$2b$12$i8txFcS0I5QYeDzZdZiUneL0W8DHm4gea8vPzSbXnmhvm8UG58zDK",
+    "role": "viewer",
+    "name": "External Observer",
+    "assigned_district": null
+  }
+]

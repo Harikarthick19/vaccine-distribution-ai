@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import PropTypes from 'prop-types'
 import { confirmDispatch } from '../services/api'
+import { useAuth } from '../context/AuthContext'
 
 const PRIORITY_STYLES = {
   HIGH: 'badge-high',
@@ -12,10 +13,14 @@ const PRIORITY_STYLES = {
  * DistributionTable — displays the RL-generated dispatch plan in a sortable table.
  */
 export default function DistributionTable({ plan, loading, onConfirm }) {
+  const { user } = useAuth();
   const [sortKey, setSortKey] = useState('priority')
   const [confirming, setConfirming] = useState(null)
   const [confirmed, setConfirmed] = useState(new Set())
   const [toast, setToast] = useState(null)
+
+  // RBAC: Only admin and logistics_officer can confirm dispatch
+  const canConfirm = user?.role === 'admin' || user?.role === 'logistics_officer';
 
   if (loading) {
     return (
@@ -33,6 +38,8 @@ export default function DistributionTable({ plan, loading, onConfirm }) {
   )
 
   const handleConfirm = async (order) => {
+    if (!canConfirm) return;
+    
     setConfirming(order.hub_id + order.destination_district)
     try {
       await confirmDispatch({
@@ -40,14 +47,14 @@ export default function DistributionTable({ plan, loading, onConfirm }) {
         destination_district: order.destination_district,
         vaccine_type: order.vaccine_type,
         doses: order.doses,
-        confirmed_by: 'logistics_officer',
+        confirmed_by: user?.email || 'authenticated_user',
       })
       setConfirmed((prev) => new Set([...prev, order.hub_id + order.destination_district]))
       setToast({ msg: `✅ Dispatched ${order.doses.toLocaleString()} doses to ${order.destination_district}`, type: 'success' })
       setTimeout(() => setToast(null), 4000)
       if (onConfirm) onConfirm(order)
-    } catch {
-      setToast({ msg: '❌ Confirmation failed. Please retry.', type: 'error' })
+    } catch (e) {
+      setToast({ msg: `❌ ${e.response?.data?.detail || 'Confirmation failed'}`, type: 'error' })
       setTimeout(() => setToast(null), 4000)
     }
     setConfirming(null)
@@ -68,7 +75,7 @@ export default function DistributionTable({ plan, loading, onConfirm }) {
     <div className="bg-[#1e293b] border border-slate-700/50 rounded-xl overflow-hidden fade-in">
       {/* Toast */}
       {toast && (
-        <div className={`fixed top-4 right-4 z-50 px-5 py-3 rounded-lg text-sm font-medium shadow-xl transition-all ${
+        <div className={`fixed top-4 right-4 z-[9999] px-5 py-3 rounded-lg text-sm font-medium shadow-xl transition-all ${
           toast.type === 'success' ? 'bg-green-500/20 border border-green-500/40 text-green-300' : 'bg-red-500/20 border border-red-500/40 text-red-300'
         }`}>
           {toast.msg}
@@ -81,6 +88,11 @@ export default function DistributionTable({ plan, loading, onConfirm }) {
           <p className="text-xs text-slate-500">PPO-optimized • {plan?.length ?? 0} orders</p>
         </div>
         <div className="flex items-center gap-2">
+          {!canConfirm && (
+            <span className="text-[10px] bg-amber-500/10 text-amber-500 border border-amber-500/20 px-2 py-0.5 rounded-full font-bold uppercase tracking-widest mr-2">
+              Viewing Only
+            </span>
+          )}
           <span className="text-xs text-slate-500">Sort:</span>
           {['priority', 'doses', 'destination_district'].map((k) => (
             <button
@@ -96,18 +108,20 @@ export default function DistributionTable({ plan, loading, onConfirm }) {
         </div>
       </div>
 
-      <div className="overflow-x-auto">
+      <div className="overflow-x-auto scrollbar-hide">
         <table className="w-full text-sm">
           <thead>
             <tr className="border-b border-slate-700/50">
               {COLS.map((col) => (
                 <th
                   key={col.key}
-                  className="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase tracking-wide cursor-pointer hover:text-slate-300"
+                  className="px-4 py-3 text-left text-[11px] font-black text-slate-500 uppercase tracking-widest cursor-pointer hover:text-slate-300"
                   onClick={() => col.sortable && setSortKey(col.key)}
                 >
-                  {col.label}
-                  {col.sortable && sortKey === col.key && <span className="ml-1 text-blue-400">↓</span>}
+                  <div className="flex items-center gap-1">
+                    {col.label}
+                    {col.sortable && sortKey === col.key && <span className="text-blue-400">↓</span>}
+                  </div>
                 </th>
               ))}
             </tr>
@@ -119,42 +133,44 @@ export default function DistributionTable({ plan, loading, onConfirm }) {
               return (
                 <tr
                   key={i}
-                  className={`border-b border-slate-700/30 hover:bg-slate-700/20 transition-colors ${
-                    isConfirmed ? 'opacity-50' : ''
+                  className={`border-b border-white/5 hover:bg-white/2 transition-colors ${
+                    isConfirmed ? 'opacity-40' : ''
                   }`}
                 >
-                  <td className="px-4 py-3 text-xs font-mono text-slate-400">{order.hub_id}</td>
-                  <td className="px-4 py-3 font-semibold text-white">{order.destination_district}</td>
+                  <td className="px-4 py-3 text-[11px] font-mono text-slate-500">{order.hub_id}</td>
+                  <td className="px-4 py-3 font-bold text-white text-[12px]">{order.destination_district}</td>
                   <td className="px-4 py-3">
-                    <span className="text-xs bg-slate-700/50 text-slate-300 px-2 py-0.5 rounded font-mono">
+                    <span className="text-[10px] bg-slate-800/80 text-slate-400 px-2 py-0.5 rounded font-bold tracking-widest border border-white/5">
                       {order.vaccine_type}
                     </span>
                   </td>
-                  <td className="px-4 py-3 font-semibold text-white">
+                  <td className="px-4 py-3 font-black text-white text-[12px]">
                     {order.doses?.toLocaleString('en-IN')}
                   </td>
                   <td className="px-4 py-3">
-                    <span className={PRIORITY_STYLES[order.priority] ?? 'badge-low'}>
+                    <span className={`text-[10px] font-black uppercase tracking-widest ${PRIORITY_STYLES[order.priority] ?? 'text-slate-500'}`}>
                       {order.priority}
                     </span>
                   </td>
-                  <td className="px-4 py-3 text-slate-400 text-xs">
-                    {order.estimated_days === 1 ? 'Today' : `${order.estimated_days} days`}
+                  <td className="px-4 py-3 text-slate-400 font-medium text-[11px]">
+                    {order.estimated_days === 1 ? 'TODAY' : `IN ${order.estimated_days} DAYS`}
                   </td>
-                  <td className="px-4 py-3 text-xs text-slate-400 max-w-48 truncate" title={order.reason}>
+                  <td className="px-4 py-3 text-[11px] text-slate-500 max-w-48 truncate italic" title={order.reason}>
                     {order.reason}
                   </td>
                   <td className="px-4 py-3">
                     <button
                       onClick={() => handleConfirm(order)}
-                      disabled={isConfirmed || confirming === key}
-                      className={`text-xs px-3 py-1.5 rounded-lg font-medium transition-all ${
+                      disabled={isConfirmed || confirming === key || !canConfirm}
+                      className={`text-[10px] px-3 py-1.5 rounded-lg font-black uppercase tracking-widest transition-all ${
                         isConfirmed
-                          ? 'bg-green-500/20 text-green-400 border border-green-500/30 cursor-not-allowed'
-                          : 'bg-blue-500/20 hover:bg-blue-500/30 text-blue-400 border border-blue-500/30 hover:border-blue-400/60'
+                          ? 'bg-emerald-500/10 text-emerald-500 border border-emerald-500/20 cursor-not-allowed shadow-[0_0_8px_rgba(16,185,129,0.1)]'
+                          : !canConfirm
+                          ? 'bg-slate-800/50 text-slate-600 border border-white/5 cursor-not-allowed opacity-50'
+                          : 'bg-blue-600/10 hover:bg-blue-600/20 text-blue-400 border border-blue-500/20 hover:border-blue-500/40'
                       }`}
                     >
-                      {isConfirmed ? '✓ Done' : confirming === key ? '...' : 'Confirm'}
+                      {isConfirmed ? 'CONFIRMED' : confirming === key ? '...' : 'DISPATCH'}
                     </button>
                   </td>
                 </tr>
