@@ -110,3 +110,1078 @@ INFO:     ('127.0.0.1', 53902) - "WebSocket /ws/live-updates" [accepted]
 INFO:     connection open
 INFO:     ('127.0.0.1', 53904) - "WebSocket /ws/live-updates" [accepted]
 INFO:     connection open
+WARNING:  WatchFiles detected changes in 'api/routes_distribution.py'. Reloading...
+INFO:     Shutting down
+INFO:     connection closed
+INFO:     connection closed
+INFO:     Waiting for background tasks to complete. (CTRL+C to force quit)
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13812]
+INFO:     Started server process [15156]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     ('127.0.0.1', 54707) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 54709) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+[VaxAI] Starting AI Vaccine Distribution System...
+[VaxAI] DEMO_MODE=True -- instant pre-baked API responses active
+[VaxAI] Ready! Docs: http://localhost:8000/docs
+INFO:     127.0.0.1:54880 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54884 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54880 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54885 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54884 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54885 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54880 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54884 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54884 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54884 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54880 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54884 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54880 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54880 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54880 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54884 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54896 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54884 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54880 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54896 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54880 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "OPTIONS /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54880 - "OPTIONS /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "OPTIONS /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "OPTIONS /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54896 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54896 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54896 - "OPTIONS /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "OPTIONS /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54896 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54911 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54913 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54911 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "OPTIONS /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54911 - "OPTIONS /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54913 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54911 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54911 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54911 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54911 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54913 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54913 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     connection closed
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/Users/harikarthick/VaxD/vaccine_system/backend/venv/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+INFO:     127.0.0.1:54913 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54913 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/dashboard/kpis HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:54913 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54911 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54919) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:54890 - "GET /api/dashboard/kpis HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:54921 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:54911 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54913 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54923) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:54890 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:54890 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54913 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54911 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54921 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54890 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54911 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54913 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54921 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54927) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54911 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54921 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54921 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54921 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54929) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54925 - "GET /api/dashboard/kpis HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:54933 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54925 - "GET /api/dashboard/kpis HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:54934 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54933 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54935 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54925 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54933 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54945 - "GET /api/dashboard/kpis HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:54946 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54948 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54949 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54949 - "GET /api/dashboard/kpis HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:54948 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54946 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54945 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55119) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:55122 - "GET /api/dashboard/kpis HTTP/1.1" 500 Internal Server Error
+INFO:     connection closed
+INFO:     127.0.0.1:55124 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55122 - "GET /api/dashboard/kpis HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:55126 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55124 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55127 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55126 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55129) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:55127 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55131) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55133 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55133 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55133 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55133 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55135) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:55133 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55137 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:55140 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55133 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55141 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55140 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55143) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:55141 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     ('127.0.0.1', 55147) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 55153) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55145 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55156 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55145 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55157 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55156 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55157 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55157 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55156 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55145 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55159 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55157 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55145 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55159 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55161 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55161 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55145 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55161 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55145 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55168 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55170 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55168 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55173 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55170 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55174 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55173 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55174 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55178 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55181 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55183 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55184 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55184 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55183 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55181 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55178 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55217 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55219 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55220 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55221 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55221 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55220 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55219 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55217 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55223 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55226 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55223 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55227 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55226 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55227 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55232 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55242 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55232 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55243 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55244 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55243 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55248 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55244 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55244 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55248 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55244 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55248 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55251 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55251 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55272 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55271 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55276 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55271 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55278 - "OPTIONS /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55278 - "POST /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55280 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55280 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55280 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55292 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55292 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55292 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55303 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55307 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55307 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55303 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55307 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55309 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55303 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55309 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55309 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55303 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55309 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55303 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55311 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55311 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55316 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55311 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55318 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55311 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55345 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55345 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55428 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55432 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55433 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55428 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55435 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55432 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55433 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55437 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55428 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55435 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55438 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55432 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55433 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55435 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55428 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55432 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55449 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55451 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55452 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55453 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55453 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55452 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55451 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55453 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55449 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55452 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55451 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55456 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55453 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55452 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55449 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55457 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55452 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55457 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55495 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55499 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55495 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55499 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55501 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55501 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55501 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55499 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55495 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55505 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55501 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55505 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55505 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55501 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55501 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55505 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55499 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55495 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55499 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55505 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55499 - "OPTIONS /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55505 - "OPTIONS /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "OPTIONS /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55495 - "OPTIONS /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55501 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55499 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55501 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55499 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55510 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55521 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55510 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55521 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55521 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55521 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55524 - "OPTIONS /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55524 - "OPTIONS /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55527 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55524 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55529 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55529 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55529 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55543 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55543 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55529 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55543 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55546 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55529 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55547 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55546 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55547 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55547 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55546 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55529 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55547 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55529 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55546 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55546 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55529 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55547 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55543 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55549 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55543 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55547 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55529 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55582 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55583 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55585 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55586 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55583 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55586 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55582 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55582 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55588 - "OPTIONS /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55590 - "POST /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55590 - "OPTIONS /api/security/decrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55588 - "POST /api/security/decrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55604 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55608 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55608 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55608 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55608 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55611 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55608 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55613 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55614 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55613 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55616 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55614 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55619 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55620 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55619 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55620 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55660 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55662 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55660 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55664 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55665 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55664 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55669 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55665 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55732 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55736 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55756 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55758 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55760 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55762 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55756 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55758 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55760 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55762 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55766 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55768 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55766 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55768 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55845) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55847 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55847 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55847 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55847 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55854) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:55847 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55849 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:55858 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55847 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55849 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55860 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55858 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55861 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55847 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55860 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55849 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55862 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55861 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55864) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:55862 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55849 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55847 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     ('127.0.0.1', 55877) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55894 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55896 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55894 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55896 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55944 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55944 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55942 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55942 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55948 - "POST /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55948 - "POST /api/security/decrypt-record HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:55991 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55991 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55991 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55991 - "GET /api/dashboard/kpis HTTP/1.1" 500 Internal Server Error
+INFO:     ('127.0.0.1', 55993) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection closed
+INFO:     127.0.0.1:55991 - "GET /api/dashboard/kpis HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:55996 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55996 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55999 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56001) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:55996 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     ('127.0.0.1', 56004) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55996 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55996 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55999 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55991 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56007 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55999 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55991 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55996 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56008 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56007 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55996 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55999 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55991 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55991 - "OPTIONS /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "OPTIONS /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55999 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55999 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56010) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55999 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55991 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55999 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56012 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55991 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56012 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:56015 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56015 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56015 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56015 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56017) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56015 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56021 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:56022 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56015 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56023 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56022 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56025) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56023 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     ('127.0.0.1', 56027) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:56023 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56022 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56015 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56021 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56023 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56029 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56021 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56022 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56021 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56022 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56022 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56021 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56023 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56029 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56015 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56029 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56023 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56022 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56029 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56022 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56023 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56015 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56029 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56015 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56023 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56021 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56034) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:56031 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56031 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56031 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56031 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56043) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56031 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56046 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:56048 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56031 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56049 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56048 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56051) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56049 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     ('127.0.0.1', 56055) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 56058) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:56061 - "OPTIONS /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56062 - "OPTIONS /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "OPTIONS /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56062 - "OPTIONS /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56064 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56064 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56064 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56062 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56068 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56062 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56070 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56068 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56068 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56062 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56070 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56068 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56070 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56074 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56074 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 56087) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:56137 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56137 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56137 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56137 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56139) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56137 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56142 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:56144 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56137 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56145 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56144 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56149) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56145 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     ('127.0.0.1', 56155) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:56151 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56170 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56172 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56173 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56173 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56172 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56170 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56151 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56183 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56184 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56186 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56187 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56187 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56186 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56184 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56183 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56225 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56228 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56225 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56229 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56228 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56229 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56229 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56228 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56225 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56233 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56228 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56233 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56229 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56229 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56273 - "OPTIONS /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56273 - "POST /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56275 - "OPTIONS /api/security/decrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56275 - "POST /api/security/decrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56285 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56289 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56285 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56289 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56291 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56291 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56302 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56303 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56305 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56303 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56309 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56305 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56305 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56303 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56305 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56303 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56321 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56325 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56344 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56346 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56344 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56344 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56344 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56346 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56346 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56346 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56380 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56383 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56380 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56385 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56383 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56387 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56380 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56385 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56389 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56383 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56390 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56387 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56385 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56380 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56401 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56402 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56404 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56405 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56405 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56404 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56402 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56401 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56415 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56416 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56418 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56419 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56419 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56418 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56416 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56415 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56431 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56432 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56434 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56435 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56435 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56434 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56432 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56431 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56445 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56447 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56448 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56449 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56449 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56448 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56447 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56445 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56457 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56458 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56460 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56461 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56461 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56460 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56458 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56457 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56470 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56471 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56472 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56474 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56474 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56472 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56471 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56470 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56481 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56481 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56485 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56481 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56486 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56485 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56487 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56489 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56486 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56491 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56485 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56487 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56481 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56487 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56485 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 56535) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:56549 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56549 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56549 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56549 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56555) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56549 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56551 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:56558 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56549 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56551 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56559 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:56558 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56561 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56563) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56565 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:56565 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56567) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:56574 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56576 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56577 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56574 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56579 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56577 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56583 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56574 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 56608) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:56680 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56683 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56685) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56683 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56687 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:56689 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56690 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56689 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56692 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56696) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56690 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     ('127.0.0.1', 56698) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     ('127.0.0.1', 56702) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:56718 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56718 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56718 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56718 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56720) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56718 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56723 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:56725 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56718 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56726 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56725 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56730) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:56718 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     ('127.0.0.1', 56734) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:56732 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56740 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56742 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56743 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56743 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56742 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56740 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56732 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56754 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56755 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56757 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56758 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56758 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56757 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56755 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56754 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56767 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56768 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56769 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56767 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56771 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56768 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56769 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56773 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56769 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56773 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56797 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56800 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56797 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56797 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56800 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56804 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56806 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56804 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56800 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56807 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56797 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56800 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56807 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56804 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56823 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56825 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56826 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56823 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56826 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56825 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56830 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56840 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56841 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56830 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56843 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56841 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56847 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56843 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56857 - "OPTIONS /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56859 - "OPTIONS /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56857 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56857 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56863 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56866 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56867 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56869 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56871 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56863 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56869 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56863 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56879 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56879 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56883 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56885 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56883 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56885 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56889 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56883 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56891 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56889 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56885 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56885 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56889 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56885 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56889 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56889 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56901 - "OPTIONS /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56901 - "POST /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56903 - "OPTIONS /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56903 - "OPTIONS /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56910 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56903 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56912 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56912 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56912 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56919 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56912 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56919 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56912 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56919 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56919 - "POST /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56919 - "OPTIONS /api/security/decrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56912 - "POST /api/security/decrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56921 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56921 - "GET /api/analytics/patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56921 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56921 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56930 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56932 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56930 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56932 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 56946) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:57390 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "OPTIONS /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 57394) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:57392 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:57398 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57392 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "OPTIONS /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "OPTIONS /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57392 - "GET /api/dashboard/kpis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "OPTIONS /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "GET /api/dashboard/district-map HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 57406) - "WebSocket /ws/live-updates" [accepted]
+INFO:     127.0.0.1:57399 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57392 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:57392 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "OPTIONS /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "OPTIONS /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57392 - "GET /api/dashboard/forecast-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "GET /api/forecast/risk-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57392 - "GET /api/forecast/training-history HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 57408) - "WebSocket /ws/live-updates" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:57392 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "OPTIONS /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "OPTIONS /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57392 - "OPTIONS /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "OPTIONS /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "GET /api/analytics/anomalies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "GET /api/analytics/xai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "GET /api/analytics/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "GET /api/analytics/expiry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "OPTIONS /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "OPTIONS /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "OPTIONS /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "OPTIONS /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "GET /api/distribution/dispatch-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "GET /api/dashboard/inventory-chart HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "OPTIONS /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "OPTIONS /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "GET /api/analytics/routes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "OPTIONS /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "OPTIONS /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "GET /api/security/audit-log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "GET /api/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "OPTIONS /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "POST /api/security/encrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "OPTIONS /api/security/decrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "POST /api/security/decrypt-record HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "GET /api/distribution/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "OPTIONS /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "GET /api/analytics/digital-twin?days=30 HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [15156]
+INFO:     Stopping reloader process [11169]
